@@ -46,19 +46,6 @@
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=likithan09&layout=compact&theme=tokyonight)
 
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=likithan09&theme=tokyonight)
-
----
-
-## 🔥 Visitor Count
-
-![](https://komarev.com/ghpvc/?username=likithan09&label=Profile+Views&color=blue)
-
----
 
 ### ✨ Quote
 
